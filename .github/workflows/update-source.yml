@@ -13,7 +13,161 @@ concurrency:
   group: update-live-source
   cancel-in-progress: false
 
+jobs:name: Update live source (standalone)
+
+on:
+  # 每天 UTC 01:17（北京时间 09:17）自动更新，可按需修改
+  schedule:
+    - cron: "17 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-live-source
+  cancel-in-progress: false
+
 jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and generate
+        env:
+          SOURCE_URL: ${{ vars.SOURCE_URL || 'https://wujb.cc.cd/' }}
+        run: |
+          python - <<'PYEOF'
+          import json, os, ssl, time
+          from datetime import datetime, timezone
+          from pathlib import Path
+          from urllib import request
+
+          URL = os.environ.get("SOURCE_URL", "https://wujb.cc.cd/")
+          UAS = [
+              "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+              "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1",
+          ]
+
+          def decode(raw, charset):
+              for enc in (charset, "utf-8-sig", "utf-8", "gb18030"):
+                  if not enc:
+                      continue
+                  try:
+                      return raw.decode(enc)
+                  except (UnicodeDecodeError, LookupError):
+                      pass
+              return raw.decode("utf-8", "replace")
+
+          def fetch():
+              last = None
+              for ua in UAS:
+                  for i in range(3):
+                      req = request.Request(URL, headers={
+                          "User-Agent": ua,
+                          "Accept": "text/html,application/xhtml+xml,*/*;q=0.8",
+                          "Accept-Language": "zh-CN,zh;q=0.9",
+                          "Referer": URL.rsplit("/", 1)[0] + "/",
+                      })
+                      try:
+                          with request.urlopen(req, timeout=30, context=ssl.create_default_context()) as r:
+                              return decode(r.read(), r.headers.get_content_charset())
+                      except Exception as e:
+                          last = e
+                          time.sleep(2 * (i + 1))
+              raise last
+
+          text = fetch()
+          groups = []
+          current = None
+          seen = set()
+          urls = set()
+          invalid = 0
+          raw_count = 0
+          for line in text.splitlines():
+              line = line.strip()
+              if not line:
+                  continue
+              if line.endswith("#genre#"):
+                  name = line[:-7].strip().rstrip(",").strip() or "未命名分组"
+                  current = {"name": name, "channels": []}
+                  groups.append(current)
+                  continue
+              if current is None:
+                  current = {"name": "未分组", "channels": []}
+                  groups.append(current)
+              if "," not in line:
+                  invalid += 1
+                  continue
+              name, url = (p.strip() for p in line.split(",", 1))
+              if not url.lower().startswith(("http://", "https://")):
+                  invalid += 1
+                  continue
+              raw_count += 1
+              urls.add(url)
+              key = (current["name"], name, url)
+              if key in seen:
+                  continue
+              seen.add(key)
+              current["channels"].append({"name": name, "url": url})
+
+          count = sum(len(g["channels"]) for g in groups)
+          if count == 0:
+              raise SystemExit("ERROR: 0 channels, abort")
+
+          out = Path(os.environ.get("OUTPUT_DIR", "output"))
+          out.mkdir(exist_ok=True)
+          (out / "source_raw.txt").write_text(text, encoding="utf-8")
+          m3u = ["#EXTM3U"]
+          for g in groups:
+              for c in g["channels"]:
+                  title = g["name"].replace('"', "'")
+                  cname = c["name"].replace('"', "'")
+                  m3u.append('#EXTINF:-1 group-title="%s",%s' % (title, cname))
+                  m3u.append(c["url"])
+          (out / "live.m3u").write_text("\n".join(m3u) + "\n", encoding="utf-8")
+          stats = {
+              "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+              "source_url": URL,
+              "group_count": len(groups),
+              "channel_count": count,
+              "duplicate_url_count": raw_count - len(urls),
+              "invalid_line_count": invalid,
+              "groups": [{"name": g["name"], "count": len(g["channels"])} for g in groups],
+          }
+          (out / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+          print("[OK]", stats["channel_count"], "channels in", stats["group_count"], "groups")
+          PYEOF
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-source
+          path: output/
+          if-no-files-found: error
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update live source $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi
+
   update:
     runs-on: ubuntu-latest
     steps:
