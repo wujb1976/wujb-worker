@@ -1,0 +1,77 @@
+?
+    尰k?  ?                  ?  ? S r SSKJr  SSKrSSKrSSKrSSKrSSKrSSKrSSK	J	r	J
+r
+  SSKJr  SSK
+JrJr  SrSrS	S
+/rSS jrSS jrSS
+ jrSS jrSS jrSS jrSS jr\S:X  a  \R6                  " \" 5       5        gg)u?   鎶撳彇鑷湁鐩存挱婧愶紝鐢熸垚鏍囧噯 M3U 鎾斁鍒楄〃涓庣粺璁℃枃浠躲€?
+榛樿璇诲彇鐜鍙橀噺 SOURCE_URL锛堟湭璁剧疆鏃朵娇鐢?https://wujb.cc.cd/锛夛紝
+杈撳嚭鍒?output/ 鐩綍锛歴ource_raw.txt銆乴ive.m3u銆乻tats.json銆??    )?annotationsN)?datetime?timezone)?Path)?error?requestzhttps://wujb.cc.cd/z#genre#zoMozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36z嘙ozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1c                蟥   ? USSS/nU H  nU(       d  M   U R                  U5      s  $    U R                  SS5      $ ! [        [        4 a     MG  f = f)Nz	utf-8-sig?utf-8?gb18030?replace)?decode?UnicodeDecodeError?LookupError)?raw?charset?candidates?encs       贕C:/Users/wujb1976/WorkBuddy/2026-12-06-09-25-43/scripts/fetch_source.py?decode_contentr   $   s_   € ?????;€J?????	???榗??"? ? ??恎榶?)?) #?0? 	??	鷖   ?=?A?Ac                髨   ? USSU R                  SS5      S   S-   SS.nUR                  U5        [        R                  " XS9$ )	Nz?text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8zzh-CN,zh;q=0.9,en;q=0.8?/?   r   ?close)z
+User-Agent?AcceptzAccept-Language?Referer?Connection)?headers)?rsplit?updater   ?Request)?url?user_agent?extra_headersr   s       r   ?build_requestr$   0   sJ   € ? ?S?4???榗??%燼?(??.??€G? 嘚丯??!?????0?0?    c           
+     髵  ? / n[          H?  n[        SUS-   5       H}  n [        XU5      n[        R                  " 5       n[
+        R                  " XqUS9 n	U	R                  5       n
+U	R                  R                  5       nS S S 5        [        W
+W5      U4s  s  $    M?     [/        SSR1                  U5      -   5      e! , (       d  f       NC= f! [        R                   a{  nUR                  S5      R                  SS5      R                  5       n
+UR                  SUR                    SUS S  S	U
+S S
+  35        UR                   S;   a   S nA  GMJ   S nAOCS nAf["         a3  nUR                  [%        U5      R&                   SU 35         S nAOS nAff = fXb:  d  GM?  [(        R*                  " [-        S
+U-  S5      5        GM?  )Nr   )?timeout?contexti,  r
+   r   zHTTP z (UA ?   z...): 閤   )i?  i?  i?  z: ?   ?   u!   鎶撳彇澶辫触锛屽皾璇曡褰?
+  - z
+  - )?USER_AGENTS?ranger$   ?ssl?create_default_contextr   ?urlopen?readr   ?get_content_charsetr   r   ?HTTPErrorr
+   ?strip?append?code?Exception?type?__name__?time?sleep?min?RuntimeError?join)r!   r'   ?retriesr#   ?failuresr"   ?attempt?req?ctx?respr   r   ?exc?bodys                 r   ?fetchrH   <   s~  € ?€H?!??楺????,圙?
+
+@?#燙癩?C???0?0?2??梍抇燬??G?????怌?"焞檒?>?>?@怗? H? &燾??3癦????? -? "? ?;竓縨筸菻?U?U?V?V? H?G ??? 
+?梮憍?搣?+?+℅癥???E?E?G????????爖?皕????G纕萪蠸W蠺W萰萛?Z?[?????.?? /? 
+@???????5?5?6癰???>????
+@? ????榪?檣ˋ?.?/s<   ?C?+B=? C?
+C?C?F?A)E?
+F?)F?Fc                蟠  ? / n[        5       n[        5       nS nSnSnU R                  5        GHO  nUR                  5       nU(       d  M  UR                  [        5      (       a_  US [        [        5      *  R                  5       R
+                  S5      R                  5       n	U	=(       d    S/ S.nUR                  U5        M?  Uc  S/ S.nUR                  U5        SU;  a  US-
+  nM?  S UR                  SS5       5       u  p玌R                  5       R                  S5      (       d  US-
+  nGM  US-
+  nUR                  U5        US	   X?nX?   a  GM(  UR                  U5        US
+   R                  X玈.5        GMR     [        S U 5       5      n
+[        U5      U
+U[        U5      -
+  UU Vs/ s H  o頢	   [        US
+   5      S
+.PM     snS.nX4$ s  snf )Nr   ?,u   鏈懡鍚嶅垎缁??name?channelsu	   鏈垎缁剅   c              3  驚   #   ? U  H  oR                  5       v ?  M     g 7f)N)r5   )?.0?parts     r   ?<genexpr>?parse_source.<locals>.<genexpr>n   s   ? € ?I?H╠焃橺焅榎?H鵶   ?)zhttp://zhttps://rK   rL   )rK   r!   c              3  ?   #   ? U  H  n[        US    5      v ?  M     g7f)rL   N)?len)rN   ?groups     r   rP   rQ   {   s   ? € ?C篎??楨??-?.?.篎鵶   ?)rK   ?count)?group_count?channel_count?duplicate_url_count?invalid_line_count?groups)
+?set?splitlinesr5   ?endswith?GENRE_MARKrS   ?rstripr6   ?split?lower?startswith?add?sum)?textrZ   ?seen_keys?seen_urls?current?invalid_lines?raw_channels?raw_line?line?group_namerK   ?channel_url?keyrW   rT   ?statss                   r   ?parse_sourcerq   S   s?  € ?€F?.?€I??€I?€G?€M?€L?桹慜?%??弤墌?????????$?$??0???0?1?7?7?9?@?@??E?K?K?M圝?)?>?>菳?O圙?廙塎??"????*??;圙?廙塎??"?恉??楺?圡??I癲穓眏?繿?H?I???? ? ?"?-?-?E?F?F?楺?圡????????恔?"?恦???2???????恈?????"?"―?E?F? &鬇 ?C笷?C?C€M??搟?&?+琧?玭?<?+酭X?
+赗X??慮琒?皕?B?C?D裄X?
+?
+€E? ??	
+s   ?Gc                驜  ? S/nU  Ht  nUS   R                  SS5      nUS    HS  nUS   R                  SS5      R                  SS5      nUR                  SU S	U 35        UR                  US
+   5        MU     Mv     UR                  SR                  U5      S-   SS9  g )
+Nz#EXTM3UrK   ?"?'rL   ?
+? z#EXTINF:-1 group-title="z",r!   r
+   ??encoding)r   r6   ?write_textr?   )rZ   ?path?linesrT   ?group_title?channelrK   s          r   ?write_m3ur~   ?   s?   € ?圞€E???楩憁?+?+–??5??榋?(圙????*?*???5?=?=竎??G圖?廘塋?3癒?????I?J?廘塋????(? )? ? 	嘜丱怐桰慖榚?$爐?+癵€O?>r%   c                 笪   ? [         R                  " SS5      R                  5       n U (       d  0 $ [        R                  " U 5      n[        U[        5      (       d  [        S5      eU$ )N?EXTRA_HEADERS? u#   EXTRA_HEADERS 蹇呴』鏄?JSON 瀵硅薄)?os?getenvr5   ?json?loads?isinstance?dict?ValueError)r   r   s     r   ?load_extra_headersr?   ?   sN   € ???怬燫?(?.?.?0€C????廽妀?媜€G?恎渢?$?$??>?????€Nr%   c            
+     髒  ? [         R                  " SS9n U R                  S[        R                  " S[
+        5      S9  U R                  S[        R                  " SS5      S9  U R                  S	[        [
+        [        R                  " S
+S5      5      S9  U R                  S
+[        [        [        R                  " SS5      5      S9  U R                  SSSS9  U R                  5       n [        5       n[        UR                  UR                  UR                  U5      u  p4[%        U5      u  pgUS   S:X  a  [        S[         R"                  S9  gUR'                  [(        R*                  " [,        R.                  5      R1                  SS9UR                  US.5        UR2                  (       a   [        [4        R6                  " USSS95        g[9        UR:                  5      nUR=                  S S S!9  US"-  R?                  US#S$9  [A        XhS%-  5        US&-  R?                  [4        R6                  " USSS9S'-   S#S$9  [        S(US)    S*US+    S,US    S-US.    S/US0    S135        [        S2US"-   S3US%-   S3US&-   35        g! [         a%  n[        SU 3[         R"                  S9   S nAgS nAff = f)4Nu   鎶撳彇鐩存挱婧愬苟鐢熸垚 M3U)?descriptionz--url?SOURCE_URL)?defaultz--output-dir?OUTPUT_DIR?outputz	--timeout?TIMEOUT?30)r9   r?   z	--retries?RETRIES?3z	--dry-run?store_trueu   鍙墦鍗扮粺璁★紝涓嶅啓鏂囦欢)?action?helpz[ERROR] )?filer   rW   r   uJ   [ERROR] 瑙ｆ瀽鍒?0 涓閬擄紝宸蹭腑姝㈠啓鍏ワ紝閬垮厤瑕嗙洊鍘嗗彶缁撴灉?seconds)?timespec)?fetched_at?source_urlr"   Fr+   )?ensure_ascii?indentT)?parents?exist_okzsource_raw.txtr
+   rw   zlive.m3uz
+stats.jsonru   z[OK] r?   u    鎶撳彇鎴愬姛锛歳V   u
+    涓垎缁?/ u    涓閬?/ 閲嶅 URL rX   u    鏉?/ 寮傚父琛?rY   u    琛寀   [OK] 宸插啓鍏?u   銆?!?argparse?ArgumentParser?add_argumentr?   r?   ?DEFAULT_URL?float?int?parse_argsr?   rH   r!   r'   r@   r8   ?print?sys?stderrrq   r   r   ?nowr   ?utc?isoformat?dry_runr?   ?dumpsr   ?output_dir?mkdirry   r~   )	?parser?argsr#   re   ?used_uarF   rZ   rp   r?   s	            r   ?mainr?   ?   s?  € ??$?$?O?P€F?
+?????????M??N?
+?????????Q??R?
+?????紃縴簓?蠺X?Y?Z??[?
+????磗???繷蠵S?T?U??V?
+???↙?_??`????€D??*?,??榙焗檋???癲穕眑繫?R??? !??&丮€F?坃???"?
+?Z詀d譨k補k?l??	嘗丩?"???4?>?>??>?R????!?	
+?? 噟噟?
+宒廽妀?║??=?>??恉梠憃?&€J???楾―??1??"?"?.?.╰竒?.?F?
+坒??-?.????*?*????爑癚?7??>?? +? ? 
+??恖?#?$?4???? ?╡癘?D?E? F??1?2?3?D繳蠯_袳`蠨a衋e?	g?? 
+圤楯?9?9?:?竕??U?V蠽Y衂d術s裐s衁t?u?v?G ? ?
+?????0?鷖   ?8J	 ?
+J8?J3?J8?__main__)r   ?bytesr   z
+str | None?return?str)r!   r?   r"   r?   r#   r?   r?   zrequest.Request)
+r!   r?   r'   r?   r@   r?   r#   r?   r?   ztuple[str, str])re   r?   r?   ztuple[list[dict], dict])rZ   z
+list[dict]rz   r   r?   ?None)r?   r?   )r?   r?   )?__doc__?__future__r   r?   r?   r?   r/   r?   r;   r   r   ?pathlibr   ?urllibr   r   r?   r^   r-   r   r$   rH   rq   r~   r?   r?   r:   ?exit? r%   r   ?<module>r?      s?   ??? #? ? ? 	? 
+? 
+? ? '? ? !?#€?€
+?	=?	%?
+€?	*?	1?W?2鬸???/
+餯 坺??嘓侶塗媀?? r%   
