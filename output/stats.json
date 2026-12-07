@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-06T01:52:01+00:00",
+  "fetched_at": "2026-12-07T05:41:13+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 43,
-  "channel_count": 2791,
-  "duplicate_url_count": 204,
+  "group_count": 40,
+  "channel_count": 2699,
+  "duplicate_url_count": 184,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -61,6 +61,10 @@
     {
       "name": "央视卫视",
       "count": 51
+    },
+    {
+      "name": "香港港台",
+      "count": 65
     },
     {
       "name": "斗鱼影视",
@@ -139,44 +143,28 @@
       "count": 233
     },
     {
-      "name": "北京北京",
-      "count": 96
-    },
-    {
-      "name": "山东青岛",
-      "count": 115
-    },
-    {
-      "name": "山东烟台",
-      "count": 15
-    },
-    {
       "name": "广东佛山",
       "count": 50
+    },
+    {
+      "name": "北京北京",
+      "count": 96
     },
     {
       "name": "上海上海",
       "count": 42
     },
     {
-      "name": "广东深圳",
-      "count": 19
-    },
-    {
       "name": "湖南长沙",
       "count": 84
     },
     {
-      "name": "广西北海",
-      "count": 50
-    },
-    {
-      "name": "山西晋中",
-      "count": 32
+      "name": "山东青岛",
+      "count": 75
     },
     {
       "name": "更新时间",
-      "count": 24
+      "count": 23
     }
   ]
 }
