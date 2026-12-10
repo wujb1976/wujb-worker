@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-09T12:48:57+00:00",
+  "fetched_at": "2026-12-10T15:24:57+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 40,
-  "channel_count": 5028,
-  "duplicate_url_count": 221,
+  "group_count": 36,
+  "channel_count": 2430,
+  "duplicate_url_count": 140,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -11,12 +11,12 @@
       "count": 50
     },
     {
-      "name": "体育1208",
-      "count": 52
+      "name": "体育1209",
+      "count": 111
     },
     {
-      "name": "体育1209",
-      "count": 106
+      "name": "体育1210",
+      "count": 79
     },
     {
       "name": "凤凰频道",
@@ -25,6 +25,10 @@
     {
       "name": "卫视4K频",
       "count": 4
+    },
+    {
+      "name": "DSJ线路",
+      "count": 73
     },
     {
       "name": "电视直播",
@@ -141,26 +145,6 @@
     {
       "name": "网络电台",
       "count": 233
-    },
-    {
-      "name": "广西贵港",
-      "count": 2561
-    },
-    {
-      "name": "上海上海",
-      "count": 42
-    },
-    {
-      "name": "广东深圳",
-      "count": 19
-    },
-    {
-      "name": "湖南衡阳",
-      "count": 31
-    },
-    {
-      "name": "广东佛山",
-      "count": 50
     },
     {
       "name": "更新时间",
