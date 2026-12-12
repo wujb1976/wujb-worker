@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-11T16:27:09+00:00",
+  "fetched_at": "2026-12-12T15:37:38+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 39,
-  "channel_count": 4243,
-  "duplicate_url_count": 180,
+  "group_count": 41,
+  "channel_count": 2712,
+  "duplicate_url_count": 173,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -11,12 +11,16 @@
       "count": 50
     },
     {
-      "name": "体育1210",
-      "count": 85
+      "name": "潇雨萌萌",
+      "count": 50
     },
     {
       "name": "体育1211",
-      "count": 113
+      "count": 107
+    },
+    {
+      "name": "体育1212",
+      "count": 78
     },
     {
       "name": "凤凰频道",
@@ -67,12 +71,20 @@
       "count": 51
     },
     {
+      "name": "香港港台",
+      "count": 65
+    },
+    {
       "name": "斗鱼影视",
       "count": 792
     },
     {
       "name": "电影轮播",
       "count": 98
+    },
+    {
+      "name": "江苏移动",
+      "count": 177
     },
     {
       "name": "北京地方",
@@ -143,20 +155,16 @@
       "count": 233
     },
     {
-      "name": "广东深圳",
-      "count": 19
-    },
-    {
       "name": "上海上海",
       "count": 42
     },
     {
-      "name": "湖南衡阳",
-      "count": 31
+      "name": "广东深圳",
+      "count": 19
     },
     {
-      "name": "广西贵港",
-      "count": 1810
+      "name": "湖南衡阳",
+      "count": 31
     },
     {
       "name": "更新时间",
