@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-12T15:37:38+00:00",
+  "fetched_at": "2026-12-13T14:28:41+00:00",
   "source_url": "https://wujb.cc.cd/",
   "group_count": 41,
-  "channel_count": 2712,
-  "duplicate_url_count": 173,
+  "channel_count": 2711,
+  "duplicate_url_count": 172,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -15,11 +15,11 @@
       "count": 50
     },
     {
-      "name": "体育1211",
+      "name": "体育1212",
       "count": 107
     },
     {
-      "name": "体育1212",
+      "name": "体育1213",
       "count": 78
     },
     {
@@ -168,7 +168,7 @@
     },
     {
       "name": "更新时间",
-      "count": 24
+      "count": 23
     }
   ]
 }
