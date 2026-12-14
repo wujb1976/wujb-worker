@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-13T14:28:41+00:00",
+  "fetched_at": "2026-12-14T15:41:28+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 41,
-  "channel_count": 2711,
-  "duplicate_url_count": 172,
+  "group_count": 39,
+  "channel_count": 2638,
+  "duplicate_url_count": 169,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -15,11 +15,11 @@
       "count": 50
     },
     {
-      "name": "体育1212",
+      "name": "体育1213",
       "count": 107
     },
     {
-      "name": "体育1213",
+      "name": "体育1214",
       "count": 78
     },
     {
@@ -155,16 +155,8 @@
       "count": 233
     },
     {
-      "name": "上海上海",
-      "count": 42
-    },
-    {
       "name": "广东深圳",
       "count": 19
-    },
-    {
-      "name": "湖南衡阳",
-      "count": 31
     },
     {
       "name": "更新时间",
