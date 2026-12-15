@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-14T15:41:28+00:00",
+  "fetched_at": "2026-12-15T20:21:38+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 39,
-  "channel_count": 2638,
-  "duplicate_url_count": 169,
+  "group_count": 37,
+  "channel_count": 2387,
+  "duplicate_url_count": 168,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -15,11 +15,11 @@
       "count": 50
     },
     {
-      "name": "体育1213",
+      "name": "体育1214",
       "count": 107
     },
     {
-      "name": "体育1214",
+      "name": "体育1215",
       "count": 78
     },
     {
@@ -37,10 +37,6 @@
     {
       "name": "电视直播",
       "count": 60
-    },
-    {
-      "name": "官网网频",
-      "count": 73
     },
     {
       "name": "广东电信",
@@ -81,10 +77,6 @@
     {
       "name": "电影轮播",
       "count": 98
-    },
-    {
-      "name": "江苏移动",
-      "count": 177
     },
     {
       "name": "北京地方",
@@ -160,7 +152,7 @@
     },
     {
       "name": "更新时间",
-      "count": 23
+      "count": 22
     }
   ]
 }
