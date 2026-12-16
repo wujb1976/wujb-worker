@@ -1,30 +1,14 @@
 {
-  "fetched_at": "2026-12-15T20:21:38+00:00",
+  "fetched_at": "2026-12-16T12:26:55+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 37,
-  "channel_count": 2387,
-  "duplicate_url_count": 168,
+  "group_count": 48,
+  "channel_count": 4260,
+  "duplicate_url_count": 150,
   "invalid_line_count": 0,
   "groups": [
     {
-      "name": "央卫频道",
-      "count": 50
-    },
-    {
-      "name": "潇雨萌萌",
-      "count": 50
-    },
-    {
-      "name": "体育1214",
-      "count": 107
-    },
-    {
-      "name": "体育1215",
-      "count": 78
-    },
-    {
       "name": "凤凰频道",
-      "count": 7
+      "count": 9
     },
     {
       "name": "卫视4K频",
@@ -79,6 +63,66 @@
       "count": 98
     },
     {
+      "name": "江苏移动",
+      "count": 177
+    },
+    {
+      "name": "上海移动",
+      "count": 92
+    },
+    {
+      "name": "湖南移动",
+      "count": 128
+    },
+    {
+      "name": "湖北移动",
+      "count": 73
+    },
+    {
+      "name": "北京移动",
+      "count": 75
+    },
+    {
+      "name": "福建移动",
+      "count": 118
+    },
+    {
+      "name": "广西移动",
+      "count": 66
+    },
+    {
+      "name": "广东移动",
+      "count": 80
+    },
+    {
+      "name": "河北移动",
+      "count": 42
+    },
+    {
+      "name": "河南移动",
+      "count": 236
+    },
+    {
+      "name": "四川移动",
+      "count": 272
+    },
+    {
+      "name": "辽宁移动",
+      "count": 131
+    },
+    {
+      "name": "山东移动",
+      "count": 452
+    },
+    {
+      "name": "北京移动",
+      "count": 128
+    },
+    {
+      "name": "海南移动",
+      "count": 74
+    },
+    {
       "name": "北京地方",
       "count": 8
     },
@@ -97,6 +141,10 @@
     {
       "name": "黑龙江频",
       "count": 7
+    },
+    {
+      "name": "江苏地方",
+      "count": 31
     },
     {
       "name": "浙江地方",
@@ -145,10 +193,6 @@
     {
       "name": "网络电台",
       "count": 233
-    },
-    {
-      "name": "广东深圳",
-      "count": 19
     },
     {
       "name": "更新时间",
