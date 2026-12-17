@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-16T12:26:55+00:00",
+  "fetched_at": "2026-12-17T07:20:09+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 48,
-  "channel_count": 4260,
-  "duplicate_url_count": 150,
+  "group_count": 51,
+  "channel_count": 4358,
+  "duplicate_url_count": 169,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "name": "广东潮州",
-      "count": 54
+      "count": 35
     },
     {
       "name": "央视卫视",
@@ -52,7 +52,7 @@
     },
     {
       "name": "香港港台",
-      "count": 65
+      "count": 27
     },
     {
       "name": "斗鱼影视",
@@ -193,6 +193,18 @@
     {
       "name": "网络电台",
       "count": 233
+    },
+    {
+      "name": "广东深圳",
+      "count": 19
+    },
+    {
+      "name": "北京北京",
+      "count": 96
+    },
+    {
+      "name": "河北石家庄",
+      "count": 40
     },
     {
       "name": "更新时间",
