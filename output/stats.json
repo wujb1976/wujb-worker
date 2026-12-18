@@ -1,11 +1,23 @@
 {
-  "fetched_at": "2026-12-17T07:20:09+00:00",
+  "fetched_at": "2026-12-18T06:38:32+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 51,
-  "channel_count": 4358,
-  "duplicate_url_count": 169,
+  "group_count": 53,
+  "channel_count": 4596,
+  "duplicate_url_count": 149,
   "invalid_line_count": 0,
   "groups": [
+    {
+      "name": "央卫频道",
+      "count": 32
+    },
+    {
+      "name": "体育1217",
+      "count": 84
+    },
+    {
+      "name": "体育1218",
+      "count": 113
+    },
     {
       "name": "凤凰频道",
       "count": 9
@@ -195,20 +207,16 @@
       "count": 233
     },
     {
-      "name": "广东深圳",
-      "count": 19
+      "name": "广西北海",
+      "count": 50
     },
     {
-      "name": "北京北京",
-      "count": 96
-    },
-    {
-      "name": "河北石家庄",
-      "count": 40
+      "name": "山东青岛",
+      "count": 115
     },
     {
       "name": "更新时间",
-      "count": 22
+      "count": 21
     }
   ]
 }
