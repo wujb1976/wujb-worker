@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-18T06:38:32+00:00",
+  "fetched_at": "2026-12-19T06:14:32+00:00",
   "source_url": "https://wujb.cc.cd/",
   "group_count": 53,
-  "channel_count": 4596,
-  "duplicate_url_count": 149,
+  "channel_count": 4665,
+  "duplicate_url_count": 148,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -11,12 +11,12 @@
       "count": 32
     },
     {
-      "name": "体育1217",
-      "count": 84
+      "name": "体育1218",
+      "count": 85
     },
     {
-      "name": "体育1218",
-      "count": 113
+      "name": "体育1219",
+      "count": 182
     },
     {
       "name": "凤凰频道",
@@ -216,7 +216,7 @@
     },
     {
       "name": "更新时间",
-      "count": 21
+      "count": 20
     }
   ]
 }
