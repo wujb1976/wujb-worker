@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-19T06:14:32+00:00",
+  "fetched_at": "2026-12-20T13:14:25+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 53,
-  "channel_count": 4665,
-  "duplicate_url_count": 148,
+  "group_count": 56,
+  "channel_count": 4837,
+  "duplicate_url_count": 151,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -11,16 +11,24 @@
       "count": 32
     },
     {
-      "name": "体育1218",
-      "count": 85
+      "name": "体育1219",
+      "count": 142
     },
     {
-      "name": "体育1219",
-      "count": 182
+      "name": "体育1220",
+      "count": 135
+    },
+    {
+      "name": "A-电视家",
+      "count": 63
+    },
+    {
+      "name": "B-电视家",
+      "count": 51
     },
     {
       "name": "凤凰频道",
-      "count": 9
+      "count": 7
     },
     {
       "name": "卫视4K频",
@@ -207,16 +215,20 @@
       "count": 233
     },
     {
+      "name": "慢直播",
+      "count": 89
+    },
+    {
       "name": "广西北海",
       "count": 50
     },
     {
       "name": "山东青岛",
-      "count": 115
+      "count": 75
     },
     {
       "name": "更新时间",
-      "count": 20
+      "count": 21
     }
   ]
 }
