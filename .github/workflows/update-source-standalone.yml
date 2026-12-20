@@ -3,7 +3,7 @@ name: Update live source (standalone)
 on:
   # 每天 UTC 01:17（北京时间 09:17）自动更新，可按需修改
   schedule:
-    - cron: "17 1 * * *"
+    - cron: "0 */8 * * *"
   workflow_dispatch:
 
 permissions:
