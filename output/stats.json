@@ -1,8 +1,8 @@
 {
-  "fetched_at": "2026-12-20T19:50:32+00:00",
+  "fetched_at": "2026-12-21T04:21:58+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 56,
-  "channel_count": 4837,
+  "group_count": 54,
+  "channel_count": 4655,
   "duplicate_url_count": 151,
   "invalid_line_count": 0,
   "groups": [
@@ -11,12 +11,12 @@
       "count": 32
     },
     {
-      "name": "体育1219",
-      "count": 142
+      "name": "体育1220",
+      "count": 123
     },
     {
-      "name": "体育1220",
-      "count": 135
+      "name": "体育1221",
+      "count": 98
     },
     {
       "name": "A-电视家",
@@ -216,15 +216,7 @@
     },
     {
       "name": "慢直播",
-      "count": 89
-    },
-    {
-      "name": "广西北海",
-      "count": 50
-    },
-    {
-      "name": "山东青岛",
-      "count": 75
+      "count": 88
     },
     {
       "name": "更新时间",
