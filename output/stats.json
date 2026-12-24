@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-23T15:55:08+00:00",
+  "fetched_at": "2026-12-24T15:49:07+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 55,
-  "channel_count": 4686,
-  "duplicate_url_count": 151,
+  "group_count": 52,
+  "channel_count": 4706,
+  "duplicate_url_count": 170,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -11,12 +11,12 @@
       "count": 32
     },
     {
-      "name": "体育1222",
-      "count": 73
+      "name": "体育1223",
+      "count": 72
     },
     {
-      "name": "体育1223",
-      "count": 83
+      "name": "体育1224",
+      "count": 79
     },
     {
       "name": "A-电视家",
@@ -147,44 +147,24 @@
       "count": 74
     },
     {
-      "name": "北京地方",
-      "count": 8
-    },
-    {
-      "name": "河南地方",
-      "count": 31
-    },
-    {
       "name": "河北地方",
-      "count": 14
-    },
-    {
-      "name": "山东地方",
-      "count": 14
+      "count": 6
     },
     {
       "name": "黑龙江频",
-      "count": 7
+      "count": 9
     },
     {
       "name": "江苏地方",
-      "count": 31
+      "count": 34
     },
     {
       "name": "浙江地方",
       "count": 34
     },
     {
-      "name": "江西地方",
-      "count": 8
-    },
-    {
       "name": "广东地方",
       "count": 9
-    },
-    {
-      "name": "广西地方",
-      "count": 7
     },
     {
       "name": "四川地方",
@@ -192,15 +172,11 @@
     },
     {
       "name": "内蒙地方",
-      "count": 20
+      "count": 32
     },
     {
       "name": "山西地方",
-      "count": 16
-    },
-    {
-      "name": "天津地方",
-      "count": 7
+      "count": 21
     },
     {
       "name": "热门歌曲",
@@ -221,6 +197,18 @@
     {
       "name": "慢直播",
       "count": 88
+    },
+    {
+      "name": "安徽黄山",
+      "count": 50
+    },
+    {
+      "name": "广东深圳",
+      "count": 19
+    },
+    {
+      "name": "香港香港",
+      "count": 17
     },
     {
       "name": "更新时间",
