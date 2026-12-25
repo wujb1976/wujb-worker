@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-24T15:49:07+00:00",
+  "fetched_at": "2026-12-25T15:53:17+00:00",
   "source_url": "https://wujb.cc.cd/",
-  "group_count": 52,
-  "channel_count": 4706,
-  "duplicate_url_count": 170,
+  "group_count": 50,
+  "channel_count": 4636,
+  "duplicate_url_count": 169,
   "invalid_line_count": 0,
   "groups": [
     {
@@ -11,12 +11,12 @@
       "count": 32
     },
     {
-      "name": "体育1223",
-      "count": 72
+      "name": "体育1224",
+      "count": 73
     },
     {
-      "name": "体育1224",
-      "count": 79
+      "name": "体育1225",
+      "count": 76
     },
     {
       "name": "A-电视家",
@@ -199,20 +199,12 @@
       "count": 88
     },
     {
-      "name": "安徽黄山",
-      "count": 50
-    },
-    {
       "name": "广东深圳",
       "count": 19
     },
     {
-      "name": "香港香港",
-      "count": 17
-    },
-    {
       "name": "更新时间",
-      "count": 21
+      "count": 20
     }
   ]
 }
