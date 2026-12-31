@@ -1,202 +1,30 @@
 {
-  "fetched_at": "2026-12-27T15:30:14+00:00",
-  "source_url": "https://wujb.cc.cd/",
-  "group_count": 48,
-  "channel_count": 4576,
-  "duplicate_url_count": 167,
+  "fetched_at": "2026-12-31T03:03:27+00:00",
+  "source_url": "https://ysp.wujb1976.workers.dev/txt",
+  "group_count": 5,
+  "channel_count": 36,
+  "duplicate_url_count": 0,
   "invalid_line_count": 0,
   "groups": [
     {
-      "name": "央卫频道",
-      "count": 32
-    },
-    {
-      "name": "体育1226",
-      "count": 114
-    },
-    {
-      "name": "体育1227",
-      "count": 92
-    },
-    {
-      "name": "C-央视频",
-      "count": 70
-    },
-    {
-      "name": "凤凰频道",
-      "count": 7
-    },
-    {
-      "name": "卫视4K频",
+      "name": "央视频道",
       "count": 4
     },
     {
-      "name": "银河卫视",
-      "count": 41
+      "name": "卫视频道",
+      "count": 14
     },
     {
-      "name": "电视直播",
-      "count": 60
+      "name": "广东频道",
+      "count": 13
     },
     {
-      "name": "广东电信",
-      "count": 63
+      "name": "影视剧场",
+      "count": 4
     },
     {
-      "name": "四川酒店",
-      "count": 35
-    },
-    {
-      "name": "浙江电信",
-      "count": 50
-    },
-    {
-      "name": "全网通频",
-      "count": 42
-    },
-    {
-      "name": "央卫代理",
-      "count": 42
-    },
-    {
-      "name": "广东潮州",
-      "count": 35
-    },
-    {
-      "name": "央视卫视",
-      "count": 51
-    },
-    {
-      "name": "香港港台",
-      "count": 50
-    },
-    {
-      "name": "斗鱼影视",
-      "count": 792
-    },
-    {
-      "name": "电影轮播",
-      "count": 98
-    },
-    {
-      "name": "江苏移动",
-      "count": 177
-    },
-    {
-      "name": "上海移动",
-      "count": 92
-    },
-    {
-      "name": "湖南移动",
-      "count": 128
-    },
-    {
-      "name": "湖北移动",
-      "count": 73
-    },
-    {
-      "name": "北京移动",
-      "count": 75
-    },
-    {
-      "name": "福建移动",
-      "count": 118
-    },
-    {
-      "name": "广西移动",
-      "count": 66
-    },
-    {
-      "name": "广东移动",
-      "count": 80
-    },
-    {
-      "name": "河北移动",
-      "count": 42
-    },
-    {
-      "name": "河南移动",
-      "count": 236
-    },
-    {
-      "name": "四川移动",
-      "count": 272
-    },
-    {
-      "name": "辽宁移动",
-      "count": 131
-    },
-    {
-      "name": "山东移动",
-      "count": 452
-    },
-    {
-      "name": "北京移动",
-      "count": 128
-    },
-    {
-      "name": "海南移动",
-      "count": 74
-    },
-    {
-      "name": "河北地方",
-      "count": 6
-    },
-    {
-      "name": "黑龙江频",
-      "count": 9
-    },
-    {
-      "name": "江苏地方",
-      "count": 34
-    },
-    {
-      "name": "浙江地方",
-      "count": 34
-    },
-    {
-      "name": "广东地方",
-      "count": 9
-    },
-    {
-      "name": "四川地方",
-      "count": 7
-    },
-    {
-      "name": "内蒙地方",
-      "count": 32
-    },
-    {
-      "name": "山西地方",
-      "count": 21
-    },
-    {
-      "name": "热门歌曲",
-      "count": 88
-    },
-    {
-      "name": "韩国女团",
-      "count": 113
-    },
-    {
-      "name": "动感舞曲",
-      "count": 41
-    },
-    {
-      "name": "网络电台",
-      "count": 233
-    },
-    {
-      "name": "慢直播",
-      "count": 88
-    },
-    {
-      "name": "广东深圳",
-      "count": 19
-    },
-    {
-      "name": "更新时间",
-      "count": 20
+      "name": "广东体育",
+      "count": 1
     }
   ]
 }
