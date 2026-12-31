@@ -30,6 +30,9 @@ jobs:
       - name: Fetch and generate
         env:
           SOURCE_URL: ${{ vars.SOURCE_URL || 'http://145.239.69.111:20240/live.txt' }}
+          # 新增的一个源：一行一个，以 # 开头的行会被忽略
+          EXTRA_SOURCE_URLS: |
+            http://45.192.97.170:6001/txt
         run: |
           python - <<'PYEOF'
           import json, os, ssl, time
